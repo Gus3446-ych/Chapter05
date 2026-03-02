@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "914536875747",
+    "project_id": "react-native-crashlytics-fec4d",
+    "storage_bucket": "react-native-crashlytics-fec4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914536875747:android:452e9ab90e350abb63e7d6",
+        "android_client_info": {
+          "package_name": "com.chapter05"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmaBB8V9S6FMK7lF1D1lDUESujAt0QjLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914536875747:android:e6b1b03179cb7ec863e7d6",
+        "android_client_info": {
+          "package_name": "com.useerrortracking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmaBB8V9S6FMK7lF1D1lDUESujAt0QjLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
